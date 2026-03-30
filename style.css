@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    border-style: none;
+    list-style: none;
+    text-decoration: none;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+.cantayner{
+    max-width: 1296px;
+    margin: 0 auto; 
+}
+header{
+    background-color: #202C36;
+}
+nav{
+    background-color: #2B3844;
+    height: 80px;
+}
+a{
+    color: #FFFFFF;
+    font-weight: 600;
+    font-size: 16px;
+}
+.ul{
+    margin-left: 80px;
+    display: flex;
+    padding-top: 30px;
+    gap: 940px;
+}
+input{
+    background-color: #2B3844;
+    margin-top: 20px;
+    padding-bottom: 15px;
+    padding-left: 15px;
+}
+i{
+    color: grey;
+}
+.input{
+    display: flex;
+    align-items: center;
+    background-color: #2B3844;
+    width: 380px;
+    margin: 45px 25px;
+}
+.card_inner{
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 160px;
+}
+.div_card{
+    background-color: #2B3844;
+}
+.p-2{
+    margin: 30px 0;
+    font-size: 18px;
+    font-weight: 800;
+    color: #FFFFFF;
+    text-align: center;
+}
+.box{
+    width: 1500px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #FFFFFF;
+    font-weight: bold;  
+    font-size: 18px;
+}
+@media (max-wigth: 900px){
+    
+    .control{
+        width: 120px;
+        height: 120px;
+    }
+}
+@media (max-wigth: 600px){
+    
+    .control{
+        width: 120px;
+        height: 120px;
+    }
+}
